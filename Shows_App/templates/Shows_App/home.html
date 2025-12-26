@@ -1,0 +1,23 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>The Show Must Go On!</title>
+    <link rel="stylesheet" href="{% static 'Shows_App/style.css' %}">
+</head>
+<body>
+    <h1>The Show Must Go On!</h1>
+
+    <img src="{% static 'Shows_App/Concert.jpg' %}" alt="Concert">
+
+    <p>This is Janelle Lopez's Demo Website</p>
+
+    <ul>
+        <li><a href="{% url 'home' %}">Home</a></li>
+        <li><a href="{% url 'query_results' %}">Query Results</a></li>
+        <li><a href="{% url 'add_show' %}">Add a New Show</a></li>
+    </ul>
+</body>
+</html>
